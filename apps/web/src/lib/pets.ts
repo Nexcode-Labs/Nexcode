@@ -63,11 +63,11 @@ export const NEXUS_PETS: NexusPet[] = [
 ];
 
 export const DEFAULT_PET_ID = "patch";
-export const PET_STORAGE_KEY = "buildflow-companion";
-export const PET_ENABLED_KEY = "buildflow-companion-enabled";
-export const PET_DETACHED_KEY = "buildflow-companion-detached";
-export const PET_POSITION_KEY = "buildflow-companion-position";
-export const PET_CHANGE_EVENT = "buildflow-companion-change";
+export const PET_STORAGE_KEY = "nexcode-companion";
+export const PET_ENABLED_KEY = "nexcode-companion-enabled";
+export const PET_DETACHED_KEY = "nexcode-companion-detached";
+export const PET_POSITION_KEY = "nexcode-companion-position";
+export const PET_CHANGE_EVENT = "nexcode-companion-change";
 
 export interface PetPosition {
   x: number;

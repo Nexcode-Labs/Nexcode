@@ -1,14 +1,14 @@
-// Buildflow brand assets (Addendum 4).
+// Nexcode brand assets (Addendum 4).
 //
-// Single source of truth for the "Built with Buildflow" watermark badge so
+// Single source of truth for the "Built with Nexcode" watermark badge so
 // the exact same visual appears in the Code Canvas live preview, on deployed
 // sites, and in any future React surface (PDF/doc export, etc.).
 //
 // The watermark is ALWAYS injected at render/deploy time only — these helpers
 // never write into the user's files table, canvas content, or repo sources.
 
-export const BUILDFLOW_LANDING_URL =
-  process.env.NEXT_PUBLIC_BUILDFLOW_URL ||
+export const NEXCODE_LANDING_URL =
+  process.env.NEXT_PUBLIC_NEXCODE_URL ||
   process.env.NEXT_PUBLIC_NEXUS_URL ||
   "https://nexus-office-pi.vercel.app";
 
@@ -16,11 +16,11 @@ export const BUILDFLOW_LANDING_URL =
 // only and never changes the project-level settings toggles.
 export const WATERMARK_DISMISS_KEY = "nx-wm-dismissed";
 
-// Buildflow brand colors: red and blue on a near-black base.
+// Nexcode brand colors: red and blue on a near-black base.
 export const WATERMARK_GRADIENT =
   "linear-gradient(135deg, #ef4444 0%, #3b82f6 100%)";
 
-// Compact Buildflow mark for the deployed-site snippet fallback.
+// Compact Nexcode mark for the deployed-site snippet fallback.
 // In the React component the logo PNG (/logo.png) renders inside the gradient
 // tile; this inline SVG is the fallback used by the self-contained vanilla
 // snippet (deployed sites) so it stays dependency-free.
@@ -41,19 +41,19 @@ export const WATERMARK_CSS = `
 
 // Landing URL used by both the React badge and the deployed-site snippet.
 // Absolute so it resolves from any deployed origin.
-const LOGO_URL = `${BUILDFLOW_LANDING_URL.replace(/\/$/, "")}/logo.png`;
+const LOGO_URL = `${NEXCODE_LANDING_URL.replace(/\/$/, "")}/logo.png`;
 
 // Badge markup shared by the vanilla snippet (preview + deployed sites) and the
-// React <BuildflowWatermark /> component.
+// React <NexcodeWatermark /> component.
 export function watermarkMarkup(): string {
-  const href = BUILDFLOW_LANDING_URL.replace(/"/g, "&quot;");
+  const href = NEXCODE_LANDING_URL.replace(/"/g, "&quot;");
   return (
     `<div data-nx-watermark class="nx-wm">` +
     `<a class="nx-wm-pill" href="${href}" target="_blank" rel="noopener noreferrer">` +
     `<span class="nx-wm-mark"><img src="${LOGO_URL}" alt="" width="12" height="12" loading="lazy" onerror="this.style.display='none'"></span>` +
-    `<span class="nx-wm-text">Built with Buildflow</span>` +
+    `<span class="nx-wm-text">Built with Nexcode</span>` +
     `</a>` +
-    `<button type="button" class="nx-wm-close" aria-label="Dismiss Buildflow watermark">&times;</button>` +
+    `<button type="button" class="nx-wm-close" aria-label="Dismiss Nexcode watermark">&times;</button>` +
     `</div>`
   );
 }

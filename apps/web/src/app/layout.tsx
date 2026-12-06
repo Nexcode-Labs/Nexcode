@@ -19,13 +19,13 @@ const geistMono = Geist_Mono({
 // `npm run assets` (scripts/generate-brand-assets.mjs).
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_BUILDFLOW_URL ||
+    process.env.NEXT_PUBLIC_NEXCODE_URL ||
     process.env.NEXT_PUBLIC_NEXUS_URL ||
     "https://nexus-office-pi.vercel.app"
   ),
   title: {
-    default: "Buildflow",
-    template: "%s · Buildflow",
+    default: "Nexcode",
+    template: "%s · Nexcode",
   },
   description: "A five-role AI dev team in one office — plan, build, review, ship.",
   manifest: "/manifest.json",
@@ -44,12 +44,12 @@ export const metadata: Metadata = {
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "Buildflow",
+    title: "Nexcode",
   },
   openGraph: {
-    title: "Buildflow",
+    title: "Nexcode",
     description: "A five-role AI dev team in one office — plan, build, review, ship.",
-    images: [{ url: "/brand/icon-512.png", width: 512, height: 512, alt: "Buildflow" }],
+    images: [{ url: "/brand/icon-512.png", width: 512, height: 512, alt: "Nexcode" }],
   },
 };
 
@@ -68,7 +68,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="min-h-full flex flex-col">
         {children}
         <PatchCompanion />
-        <BuildflowBackdrop />
+        <NexcodeBackdrop />
         <AmbientVideoBackground />
       </body>
     </html>
@@ -89,6 +89,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 // - `pointer-events: none` and `z-index: -1` keep it strictly behind the app
 //   shell — clicks, scrolling, and layout are unaffected; `aria-hidden` keeps
 //   it out of the a11y tree.
-function BuildflowBackdrop() {
+function NexcodeBackdrop() {
   return <div aria-hidden="true" className="nx-backdrop" />;
 }

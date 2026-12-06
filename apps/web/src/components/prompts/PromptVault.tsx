@@ -2,9 +2,9 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import type { Prompt } from "@/types/db";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const nexus = createNexusClient();
 
@@ -83,13 +83,13 @@ export default function PromptVault({ initialPrompts }: { initialPrompts: Prompt
       <div className="mx-auto max-w-3xl">
         <div className="mb-6 flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <BuildflowLogo surface="nav" />
+            <NexcodeLogo surface="nav" />
             <div>
               <Link
                 href="/projects"
                 className="data-mono text-xs text-neutral-500 hover:text-[var(--term-accent)]"
               >
-                ~/buildflow
+                ~/nexcode
               </Link>
               <h1 className="mt-1 text-2xl font-semibold">Prompt Vault</h1>
               <p className="data-mono mt-0.5 text-[11px] text-neutral-600">

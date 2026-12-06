@@ -4,7 +4,7 @@ import { createClient } from "@/lib/supabase/server";
 import RepoImportPicker from "@/components/projects/RepoImportPicker";
 import OnboardingTour from "@/components/onboarding/OnboardingTour";
 import SetupRequired from "@/components/SetupRequired";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 export default async function ProjectsPage() {
   if (
@@ -36,14 +36,14 @@ export default async function ProjectsPage() {
           {/* Keep the terminal cue, but make it read as a deliberate location bar. */}
           <div className="projects-bootline data-mono" aria-label="Current workspace location">
             <span className="projects-bootline__dot" aria-hidden="true" />
-            <span className="projects-bootline__user">buildflow@studio</span>
+            <span className="projects-bootline__user">nexcode@studio</span>
             <span className="projects-bootline__path">~/projects</span>
             <span className="projects-bootline__command">$ ls -la</span>
           </div>
 
           <div className="projects-masthead">
             <div className="projects-heading">
-              <BuildflowLogo surface="nav" />
+              <NexcodeLogo surface="nav" />
               <div>
                 <h1>Your Projects</h1>
                 <p>Connect a repository or jump back into your work.</p>

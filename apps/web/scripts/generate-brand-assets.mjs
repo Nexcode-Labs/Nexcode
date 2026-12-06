@@ -1,4 +1,4 @@
-// Generates public/brand/*.png from the Buildflow vector mark + public/background.png.
+// Generates public/brand/*.png from the Nexcode vector mark + public/background.png.
 // Placeholder art is synthesized if the source assets don't exist yet, so this
 // runs on a fresh clone; drop in real assets and re-run: `npm run assets`.
 // Dev-only tooling — never runs inside `next build`. sharp is already in the
@@ -52,10 +52,10 @@ const BG_SVG = `<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="108
 const ICON_SIZES = [16, 32, 180, 192, 512];
 
 async function main() {
-  console.log("Buildflow brand assets:");
+  console.log("Nexcode brand assets:");
 
-  const logoPath = path.join(PUBLIC, "brand", "buildflow-mark.svg");
-  if (!fs.existsSync(logoPath)) throw new Error("Missing public/brand/buildflow-mark.svg");
+  const logoPath = path.join(PUBLIC, "brand", "nexcode-mark.svg");
+  if (!fs.existsSync(logoPath)) throw new Error("Missing public/brand/nexcode-mark.svg");
   // Keep legacy logo and favicon URLs aligned with the current product mark.
   await sharp(logoPath).resize(512, 512).png().toFile(path.join(PUBLIC, "logo.png"));
   await sharp(logoPath).resize(32, 32).png().toFile(path.join(PUBLIC, "favicon.png"));

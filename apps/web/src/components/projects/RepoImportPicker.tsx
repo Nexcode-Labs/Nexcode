@@ -2,13 +2,13 @@
 
 // Addendum 13 Phase 2: primary project entry point. In-app repo creation is
 // gone (per spec) — this picker lists the user's personal GitHub account and
-// every org they belong to, and importing a repo creates the Buildflow
+// every org they belong to, and importing a repo creates the Nexcode
 // project linked to it. The "create it on GitHub first" hint links out to
 // github.com/new with a refresh button.
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const nexus = createNexusClient();
 // (no other imports needed — tour anchors are plain attributes)
@@ -112,7 +112,7 @@ export default function RepoImportPicker() {
     void Promise.resolve().then(() => loadAll());
   }, [loadAll]);
 
-  // Importing = create the Buildflow project linked to the picked repo.
+  // Importing = create the Nexcode project linked to the picked repo.
   async function importRepo(fullName: string) {
     if (importing) return;
     setImporting(fullName);

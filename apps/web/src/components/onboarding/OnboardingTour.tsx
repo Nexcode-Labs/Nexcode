@@ -8,7 +8,7 @@
 // per-user via /api/me/onboarding.
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const nexus = createNexusClient();
 

@@ -65,7 +65,7 @@ export default function PatchCompanion() {
       ? "MEET THE CREW"
       : pathname?.startsWith("/projects")
         ? "READY TO BUILD"
-        : "YOUR BUILDFLOW SIDEKICK";
+        : "YOUR NEXCODE SIDEKICK";
 
   useEffect(() => {
     const syncSettings = () => {
@@ -231,13 +231,13 @@ export default function PatchCompanion() {
       notifyPetChange();
       const popup = window.open(
         `${window.location.origin}/pet-window`,
-        "buildflow-companion",
+        "nexcode-companion",
         "popup,width=320,height=360,resizable=yes"
       );
       if (!popup) {
         savePetDetached(false);
         notifyPetChange();
-        setNotice("Your browser blocked the pet window. Allow pop-ups for Buildflow and try again.");
+        setNotice("Your browser blocked the pet window. Allow pop-ups for Nexcode and try again.");
         return;
       }
       setNotice("");
@@ -265,7 +265,7 @@ export default function PatchCompanion() {
     <aside
       ref={rootRef}
       className={`patch-companion${open ? " patch-companion--open" : ""}${moveMode ? " patch-companion--moving" : ""}${dragging ? " patch-companion--dragging" : ""}`}
-      aria-label={`${pet.name}, your Buildflow companion`}
+      aria-label={`${pet.name}, your Nexcode companion`}
       style={companionStyle}
     >
       {open && (
@@ -304,7 +304,7 @@ export default function PatchCompanion() {
                 </button>
               )}
               <button className="patch-companion__reply" type="button" onClick={handlePopout}>
-                {isPetWindow ? "Bring me back to Buildflow" : "Open in its own window"}
+                {isPetWindow ? "Bring me back to Nexcode" : "Open in its own window"}
                 <span aria-hidden="true">{isPetWindow ? "↙" : "↗"}</span>
               </button>
               {notice && <p className="patch-companion__notice" role="status">{notice}</p>}
@@ -325,7 +325,7 @@ export default function PatchCompanion() {
         onPointerUp={endDrag}
         onPointerCancel={endDrag}
         onKeyDown={moveWithKeyboard}
-        aria-label={moveMode ? `Move ${pet.name}. Use arrow keys to reposition, or drag.` : open ? `Close ${pet.name} message` : `Meet ${pet.name}, your Buildflow sidekick`}
+        aria-label={moveMode ? `Move ${pet.name}. Use arrow keys to reposition, or drag.` : open ? `Close ${pet.name} message` : `Meet ${pet.name}, your Nexcode sidekick`}
         aria-expanded={open}
         aria-controls={open ? "patch-companion-message" : undefined}
       >

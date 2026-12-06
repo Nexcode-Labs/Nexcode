@@ -504,10 +504,10 @@ body:has(.setup-shell) aside.patch-companion {
   display: none !important;
 }
 
-/* Public Buildflow landing page: editorial split hero with a cursor-driven
+/* Public Nexcode landing page: editorial split hero with a cursor-driven
    mask reveal. The workspace mockup is local markup, so it stays crisp and
    does not depend on a third-party image or CDN. */
-.buildflow-landing {
+.nexcode-landing {
   position: relative;
   isolation: isolate;
   overflow: clip;
@@ -713,7 +713,7 @@ body:has(.setup-shell) aside.patch-companion {
     #0b0d12;
 }
 
-/* Patch, the small interactive Buildflow companion. The 8×11 atlas is shown at
+/* Patch, the small interactive Nexcode companion. The 8×11 atlas is shown at
    half scale; row zero contains the six-frame idle animation. */
 .patch-companion {
   position: fixed;
@@ -1204,7 +1204,7 @@ body:has(.pet-window-shell) .patch-companion__button {
   .canvas-empty__action { transition: none; }
 }
 
-/* Buildflow chat composer, adapted from the supplied full-screen reference. */
+/* Nexcode chat composer, adapted from the supplied full-screen reference. */
 .chat-panel { position: relative; }
 
 .chat-session {

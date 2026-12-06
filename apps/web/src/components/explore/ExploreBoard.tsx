@@ -3,8 +3,8 @@
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { createNexusClient } from "@buildflow/api-client";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import { createNexusClient } from "@nexcode/api-client";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 const nexus = createNexusClient();
 const categories = ["All Builds", "Fullstack", "Mobile", "AI Apps", "Web3", "DevOps"] as const;
@@ -98,8 +98,8 @@ export default function ExploreBoard({ signedIn }: { signedIn: boolean }) {
     <div className="grid min-h-[calc(100vh-5rem)] lg:grid-cols-[220px_minmax(0,1fr)]">
       <aside className="hidden border-r border-white/[0.07] px-5 py-7 lg:block">
         <Link href="/projects" className="mb-10 flex items-center gap-3 text-sm font-semibold tracking-wide text-white">
-          <BuildflowLogo surface="nav" />
-          Buildflow
+          <NexcodeLogo surface="nav" />
+          Nexcode
         </Link>
         <p className="mb-3 px-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-neutral-600">Workspace</p>
         <nav aria-label="Workspace" className="space-y-1">
@@ -126,7 +126,7 @@ export default function ExploreBoard({ signedIn }: { signedIn: boolean }) {
               <span className="h-1.5 w-1.5 rounded-full bg-red-400" /> Community board
             </div>
             <h1 className="text-3xl font-semibold tracking-tight text-white sm:text-4xl">Explore builds</h1>
-            <p className="mt-2 max-w-xl text-sm leading-relaxed text-neutral-400">Discover ideas and prompts shared by builders. Bring any prompt straight into your Buildflow workspace.</p>
+            <p className="mt-2 max-w-xl text-sm leading-relaxed text-neutral-400">Discover ideas and prompts shared by builders. Bring any prompt straight into your Nexcode workspace.</p>
           </div>
           <Link href="/prompts" className="rounded-lg border border-white/10 px-4 py-2.5 text-sm font-medium text-neutral-200 transition hover:border-blue-400/40 hover:bg-blue-400/[0.06]">Your Prompt Vault <span className="ml-1 text-blue-300">↗</span></Link>
         </div>
@@ -176,7 +176,7 @@ export default function ExploreBoard({ signedIn }: { signedIn: boolean }) {
               <div aria-hidden="true" className="absolute inset-5 rounded-xl border border-blue-300/10" />
               <div aria-hidden="true" className="absolute inset-9 rounded-xl border border-red-300/10" />
               <div className="flex h-20 w-20 items-center justify-center rounded-2xl border border-blue-300/20 bg-blue-400/[0.08] text-3xl text-blue-200 shadow-[0_0_60px_rgba(59,130,246,0.16)]">✳</div>
-              <span className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-600">Buildflow community</span>
+              <span className="absolute bottom-4 left-4 font-mono text-[10px] uppercase tracking-[0.16em] text-neutral-600">Nexcode community</span>
             </div>
           </div>
         </article>}

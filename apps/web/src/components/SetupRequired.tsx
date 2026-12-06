@@ -1,4 +1,4 @@
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 const STEPS = [
   {
@@ -15,7 +15,7 @@ const STEPS = [
     title: "Add the connection settings",
     content: (
       <>
-        Set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> in the environment where you run Buildflow.
+        Set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> in the environment where you run Nexcode.
       </>
     ),
   },
@@ -35,10 +35,10 @@ export default function SetupRequired() {
     <main className="setup-shell grid min-h-screen place-items-center px-5 py-6 sm:px-8 sm:py-12">
       <section className="w-full max-w-2xl rounded-2xl border border-white/10 bg-[#101219]/95 p-5 shadow-[0_24px_80px_rgba(0,0,0,0.45)] sm:p-9">
         <header className="mb-5 flex flex-wrap items-center gap-4 sm:mb-7">
-          <BuildflowLogo surface="card" className="h-14 w-14 shrink-0" />
+          <NexcodeLogo surface="card" className="h-14 w-14 shrink-0" />
           <div className="min-w-0">
             <p className="mb-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-blue-300">Workspace setup</p>
-            <h1 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">Connect Buildflow</h1>
+            <h1 className="text-xl font-semibold tracking-tight text-white sm:text-2xl">Connect Nexcode</h1>
           </div>
           <span className="ml-auto shrink-0 rounded-full border border-red-400/25 bg-red-400/[0.08] px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.12em] text-red-300">
             Setup required

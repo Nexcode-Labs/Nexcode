@@ -1,4 +1,4 @@
-// Buildflow — role registry. One source of truth for role names,
+// Nexcode — role registry. One source of truth for role names,
 // accent colors, and inline SVG glyphs (no icon library dependency).
 
 export const ROLES = ["strategist", "builder", "analyst", "qa", "ops"];

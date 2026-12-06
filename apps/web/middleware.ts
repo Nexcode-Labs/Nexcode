@@ -14,7 +14,7 @@ function setupPageHtml() {
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#0b0d12" />
-    <title>Buildflow — Setup required</title>
+    <title>Nexcode — Setup required</title>
     <style>
       :root { color-scheme: dark; }
       * { box-sizing: border-box; }
@@ -67,13 +67,13 @@ function setupPageHtml() {
   <body>
     <div class="card">
       <header class="brand">
-        <img src="/brand/buildflow-mark.svg" alt="Buildflow logo" width="56" height="56" />
-        <div><p class="eyebrow">Workspace setup</p><h1>Connect Buildflow</h1></div>
+        <img src="/brand/nexcode-mark.svg" alt="Nexcode logo" width="56" height="56" />
+        <div><p class="eyebrow">Workspace setup</p><h1>Connect Nexcode</h1></div>
       </header>
       <p class="sub">The app is running, but this environment doesn’t have its Supabase connection configured yet. Use your existing project; you don’t need to create another one.</p>
       <ol>
         <li><span class="step">01</span><div><p class="step-title">Connect your Supabase project</p><p class="step-copy">In <a class="supabase" href="https://supabase.com/dashboard">Supabase → Project Settings → API</a>, copy the Project URL and anon/publishable key.</p></div></li>
-        <li><span class="step">02</span><div><p class="step-title">Add the connection settings</p><p class="step-copy">Set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> in the environment where Buildflow runs.</p></div></li>
+        <li><span class="step">02</span><div><p class="step-title">Add the connection settings</p><p class="step-copy">Set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code> in the environment where Nexcode runs.</p></div></li>
         <li><span class="step">03</span><div><p class="step-title">Restart and reload</p><p class="step-copy">Locally, add them to <code>apps/web/.env.local</code> and restart the app. In Vercel, add them to the correct environment and redeploy.</p></div></li>
       </ol>
       <p class="hint">If the database has not been initialized, apply the SQL files in <code>supabase/migrations/</code>. To enable AI runs, also configure <code>NEXUS_ENCRYPTION_KEY</code> and at least one provider API key.</p>
@@ -99,7 +99,7 @@ export async function middleware(request: NextRequest) {
     return NextResponse.json(
       {
         error:
-          "Buildflow is not configured yet. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in Settings → Environment.",
+          "Nexcode is not configured yet. Add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY in Settings → Environment.",
       },
       { status: 503 }
     );

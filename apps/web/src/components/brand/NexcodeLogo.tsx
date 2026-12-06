@@ -5,7 +5,7 @@ import { useState } from "react";
 import HackerGlow from "./HackerGlow";
 
 // Addendum 6: single responsive logo component used by the workspace nav,
-// projects/prompts headers, the login card, and <BuildflowWatermark />.
+// projects/prompts headers, the login card, and <NexcodeWatermark />.
 // next/image serves appropriately sized variants per device rather than always
 // shipping the full 512x512 file; the `sizes` hint keeps fetches correct at
 // every breakpoint (320px → 2560px).
@@ -36,7 +36,7 @@ const SURFACES = {
 
 type Surface = keyof typeof SURFACES;
 
-export default function BuildflowLogo({
+export default function NexcodeLogo({
   surface,
   className = "",
   glow = false,
@@ -53,8 +53,8 @@ export default function BuildflowLogo({
     <span className={`relative inline-flex select-none ${cfg.className} ${className}`}>
       {glow && <HackerGlow className="-inset-3" />}
       <Image
-        src="/brand/buildflow-mark.svg"
-        alt="Buildflow logo"
+        src="/brand/nexcode-mark.svg"
+        alt="Nexcode logo"
         className="relative h-full w-full select-none object-contain"
         width={128}
         height={128}

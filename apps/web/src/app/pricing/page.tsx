@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 export const metadata: Metadata = {
   title: "Pricing",
@@ -16,7 +16,7 @@ const FREE_FEATURES = [
   "GitHub storage + deploy",
   "Prompt Vault, Memory Board, Audit Log",
   "Bring-your-own API keys (Integrations panel)",
-  "Buildflow watermark on preview + deployed sites",
+  "Nexcode watermark on preview + deployed sites",
 ];
 
 const PRO_FEATURES = [
@@ -50,8 +50,8 @@ export default function PricingPage() {
       <div className="mx-auto max-w-4xl px-6 py-12">
         <div className="mb-10 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-2">
-            <BuildflowLogo surface="nav" />
-            <span className="text-sm font-semibold">Buildflow</span>
+            <NexcodeLogo surface="nav" />
+            <span className="text-sm font-semibold">Nexcode</span>
           </Link>
           <Link
             href="/login"

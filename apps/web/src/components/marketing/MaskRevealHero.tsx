@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 const projects = [
   { name: "Studio site", detail: "Next.js · Updated just now", tone: "blue" },
@@ -14,12 +14,12 @@ function WorkspacePreview() {
     <div className="preview-window">
       <div className="preview-topbar">
         <div className="preview-dots" aria-hidden="true"><i /><i /><i /></div>
-        <span className="preview-path">buildflow / workspace</span>
+        <span className="preview-path">nexcode / workspace</span>
         <span className="preview-live"><i /> LIVE</span>
       </div>
       <div className="preview-content">
         <div className="preview-sidebar" aria-hidden="true">
-          <span className="preview-sidebar-mark"><BuildflowLogo surface="watermark" /></span>
+          <span className="preview-sidebar-mark"><NexcodeLogo surface="watermark" /></span>
           <i className="selected" /><i /><i /><i />
           <span className="preview-sidebar-bottom" />
         </div>
@@ -86,7 +86,7 @@ export default function MaskRevealHero() {
       ref={stageRef}
       className={`mask-hero-stage${revealed ? " is-revealed" : ""}${pinned ? " is-pinned" : ""}`}
       role="group"
-      aria-label="Buildflow workspace preview. Move your pointer to reveal the highlighted view."
+      aria-label="Nexcode workspace preview. Move your pointer to reveal the highlighted view."
     >
       <div className="stage-orbit stage-orbit-one" aria-hidden="true" />
       <div className="stage-orbit stage-orbit-two" aria-hidden="true" />

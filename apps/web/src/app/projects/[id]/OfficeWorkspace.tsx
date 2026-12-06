@@ -10,7 +10,7 @@ import ConnectionsPanel from "@/components/settings/ConnectionsPanel";
 import IntegrationsPanel from "@/components/settings/IntegrationsPanel";
 import BrandingPanel from "@/components/settings/BrandingPanel";
 import UpgradeCard from "@/components/settings/UpgradeCard";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import AccountPanel from "@/components/settings/AccountPanel";
 import DisplayNamePrompt from "@/components/account/DisplayNamePrompt";
 import DeployDesk from "@/components/deploy/DeployDesk";
@@ -77,9 +77,9 @@ export default function OfficeWorkspace({
       <header className="workspace-header">
         <div className="workspace-header__top">
           <div className="workspace-header__identity">
-            <BuildflowLogo surface="nav" className="shrink-0" />
+            <NexcodeLogo surface="nav" className="shrink-0" />
             <Link href="/projects" className="workspace-header__breadcrumb">
-              ~/buildflow
+              ~/nexcode
             </Link>
             <span className="workspace-header__separator" aria-hidden="true">/</span>
             <h1 className="workspace-header__title" title={projectState.name}>

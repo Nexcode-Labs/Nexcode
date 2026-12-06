@@ -2,7 +2,7 @@
 
 import { useCallback, useSyncExternalStore, useState } from "react";
 import Link from "next/link";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import {
   DEFAULT_PET_ID,
   getPetDetached,
@@ -62,7 +62,7 @@ export default function CompanionsPage() {
     try {
       savePetDetached(false);
       notifyPetChange();
-      setStatus("Companion returned to the Buildflow window");
+      setStatus("Companion returned to the Nexcode window");
     } catch {
       setStatus("Could not return the companion to this window");
     }
@@ -72,7 +72,7 @@ export default function CompanionsPage() {
     <main className="min-h-screen px-5 py-10 text-neutral-100 sm:px-8">
       <div className="mx-auto max-w-5xl">
         <header className="mb-10 flex items-center gap-4">
-          <BuildflowLogo surface="nav" />
+          <NexcodeLogo surface="nav" />
           <div className="ml-auto flex items-center gap-4">
             {status && <span role="status" className="text-xs text-emerald-300">{status}</span>}
             <Link href="/projects" className="font-mono text-xs text-neutral-400 hover:text-white">← Projects</Link>
@@ -80,10 +80,10 @@ export default function CompanionsPage() {
         </header>
 
         <div className="mb-8 max-w-2xl">
-          <p className="font-mono text-[11px] uppercase tracking-[.2em] text-emerald-300">Buildflow companions</p>
+          <p className="font-mono text-[11px] uppercase tracking-[.2em] text-emerald-300">Nexcode companions</p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight sm:text-4xl">Pick your office sidekick</h1>
           <p className="mt-3 text-sm leading-6 text-neutral-400">
-            Choose who keeps you company. Your companion follows you across Buildflow on this browser.
+            Choose who keeps you company. Your companion follows you across Nexcode on this browser.
           </p>
         </div>
 
@@ -94,8 +94,8 @@ export default function CompanionsPage() {
               {detached
                 ? "Your companion is in its own window. Bring it back here whenever you like."
                 : enabled
-                ? "Your companion is visible across Buildflow. Open its message to move it or pop it into its own window."
-                : "Off by default. Turn it on when you want a companion in your Buildflow window."}
+                ? "Your companion is visible across Nexcode. Open its message to move it or pop it into its own window."
+                : "Off by default. Turn it on when you want a companion in your Nexcode window."}
             </p>
           </div>
           <div className="flex shrink-0 flex-wrap items-center gap-3">
@@ -154,7 +154,7 @@ export default function CompanionsPage() {
                 <p className="mt-4 border-t border-white/10 pt-3 text-xs italic text-neutral-300">“{pet.greeting}”</p>
                 <span className={`mt-4 inline-flex items-center gap-2 text-xs font-medium ${active ? "text-emerald-200" : "text-neutral-400 group-hover:text-white"}`}>
                   <span className={`h-1.5 w-1.5 rounded-full ${active ? "bg-emerald-300" : "bg-neutral-600 group-hover:bg-white/70"}`} aria-hidden="true" />
-                  {active ? "Following you across Buildflow" : "Choose this companion"}
+                  {active ? "Following you across Nexcode" : "Choose this companion"}
                 </span>
               </button>
             );

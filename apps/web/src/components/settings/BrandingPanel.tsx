@@ -1,9 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import BuildflowWatermark from "@/components/brand/BuildflowWatermark";
+import NexcodeWatermark from "@/components/brand/NexcodeWatermark";
 import type { Project } from "@/types/db";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const nexus = createNexusClient();
 
@@ -65,13 +65,13 @@ export default function BrandingPanel({
     <section>
       <h2 className="mb-1 text-lg font-semibold">Branding</h2>
       <p className="mb-4 text-sm text-neutral-500">
-        Buildflow watermark — injected at preview/deploy time only. Your source files are
+        Nexcode watermark — injected at preview/deploy time only. Your source files are
         never modified.
       </p>
 
       <div className="space-y-2">
         <ToggleRow
-          label="Show Buildflow watermark in preview"
+          label="Show Nexcode watermark in preview"
           hint="Appears in the Code Canvas live preview."
           checked={previewWatermark}
           disabled={saving}
@@ -102,7 +102,7 @@ export default function BrandingPanel({
       <div className="mt-5 rounded-lg border border-neutral-800 bg-neutral-950 p-3">
         <p className="mb-2 text-xs text-neutral-500">Badge preview:</p>
         <div className="relative h-14 overflow-hidden rounded border border-neutral-800 bg-neutral-900">
-          <BuildflowWatermark />
+          <NexcodeWatermark />
         </div>
         <p className="mt-2 text-[11px] text-neutral-600">
           Low opacity until hovered; the × hides it for this browser session only.

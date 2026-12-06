@@ -1,4 +1,4 @@
-// @nexus/pipeline-types — shared TypeScript types for every Buildflow
+// @nexus/pipeline-types — shared TypeScript types for every Nexcode
 // surface (web app, CLI, future surfaces). Zero runtime dependencies so it
 // can be imported from any package without pulling in the server stack.
 

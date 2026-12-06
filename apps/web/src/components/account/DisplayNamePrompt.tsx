@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import { createClient } from "@/lib/supabase/client";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const nexus = createNexusClient();
 
@@ -81,7 +81,7 @@ export default function DisplayNamePrompt() {
     >
       <div className="glass-panel w-full max-w-sm rounded-xl p-8">
         <div className="mb-5 flex flex-col items-center text-center">
-          <BuildflowLogo surface="card" glow className="mb-3" />
+          <NexcodeLogo surface="card" glow className="mb-3" />
           <h2 className="text-xl font-semibold text-neutral-100">
             What should we call you?
           </h2>

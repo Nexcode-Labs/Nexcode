@@ -5,13 +5,13 @@ import Link from "next/link";
 import Editor from "@monaco-editor/react";
 import { injectWatermark } from "@/lib/brand";
 import type { ProjectFile } from "@/types/db";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 
 const fileCache = new Map<string, { files: ProjectFile[]; timestamp: number }>();
 const CACHE_TTL = 15_000;
 
 // Same-origin shared client — file CRUD + undo go through
-// @buildflow/api-client instead of raw fetch.
+// @nexcode/api-client instead of raw fetch.
 const nexus = createNexusClient();
 
 function languageForPath(path: string): string {
@@ -224,7 +224,7 @@ export default function CodeCanvas({
                     <path d="m8 19 2 2 4-4" stroke="#6ea5ff" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </div>
-                <p className="canvas-empty__eyebrow">Buildflow canvas</p>
+                <p className="canvas-empty__eyebrow">Nexcode canvas</p>
                 <h2>{files.length ? "Choose a file to get started" : "Your canvas is ready"}</h2>
                 <p className="canvas-empty__copy">
                   {files.length

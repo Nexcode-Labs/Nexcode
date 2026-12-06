@@ -6,11 +6,11 @@ import RoleMessage from "./RoleMessage";
 import RelayTrack from "./RelayTrack";
 import type { PipelineStep, Role } from "@/types/db";
 import { stripMemoryBlock, stripStrategistBlock, parseStrategistOutput } from "@/lib/pipeline/memory";
-import { createNexusClient, ApiError } from "@buildflow/api-client";
-import type { PipelineBuildBrief } from "@buildflow/api-client";
+import { createNexusClient, ApiError } from "@nexcode/api-client";
+import type { PipelineBuildBrief } from "@nexcode/api-client";
 
 // Same-origin client (cookie auth) — every request below goes through the
-// shared @buildflow/api-client package instead of raw fetch.
+// shared @nexcode/api-client package instead of raw fetch.
 const nexus = createNexusClient();
 
 const SHORT_SEQUENCE: Role[] = ["strategist", "ops"];
@@ -220,7 +220,7 @@ export default function ChatPanel({
       <div className="chat-transcript flex-1 space-y-6 overflow-y-auto px-4 py-4">
         {runs.length === 0 && (
           <div className="chat-empty" data-tour="office-chat">
-            <p className="chat-empty__path data-mono">buildflow@studio <span>/</span> project chat</p>
+            <p className="chat-empty__path data-mono">nexcode@studio <span>/</span> project chat</p>
             <h2>Describe what you want to build.</h2>
             <p>
               Say something to your team. Simple questions get a direct answer from the
@@ -307,7 +307,7 @@ export default function ChatPanel({
 
       <form onSubmit={handleSubmit} className="chat-composer">
         <div
-          id="buildflow-build-brief"
+          id="nexcode-build-brief"
           className="chat-context grid gap-2 sm:grid-cols-2"
           hidden={!showBuildBrief}
         >
@@ -376,13 +376,13 @@ export default function ChatPanel({
             </div>
 
             <div className="chat-composer__right">
-              <span className="chat-composer__team">Buildflow team</span>
+              <span className="chat-composer__team">Nexcode team</span>
               <button
                 type="button"
                 className="chat-composer__attach"
                 aria-label={showBuildBrief ? "Close build brief" : "Add build brief and references"}
                 aria-expanded={showBuildBrief}
-                aria-controls="buildflow-build-brief"
+                aria-controls="nexcode-build-brief"
                 title="Build brief and references"
                 disabled={pending}
                 onClick={() => setShowBuildBrief((open) => !open)}
@@ -395,8 +395,8 @@ export default function ChatPanel({
                 type="submit"
                 disabled={pending || !input.trim()}
                 className="chat-composer__send"
-                aria-label={pending ? "Buildflow team is working" : "Send to Buildflow team"}
-                title={pending ? "Running" : "Run Buildflow team"}
+                aria-label={pending ? "Nexcode team is working" : "Send to Nexcode team"}
+                title={pending ? "Running" : "Run Nexcode team"}
               >
                 {pending ? (
                   <span className="chat-composer__spinner" aria-hidden="true" />

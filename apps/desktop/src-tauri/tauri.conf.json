@@ -1,15 +1,15 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Buildflow",
+  "productName": "Nexcode",
   "version": "0.1.2",
-  "identifier": "com.buildflow.desktop",
+  "identifier": "com.nexcode.desktop",
   "build": {
     "frontendDist": "https://nexus-office-pi.vercel.app/"
   },
   "app": {
     "windows": [
       {
-        "title": "Buildflow",
+        "title": "Nexcode",
         "width": 1440,
         "height": 920,
         "minWidth": 980,

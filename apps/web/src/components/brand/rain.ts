@@ -1,4 +1,4 @@
-// Shared "Matrix code rain" engine for the Buildflow brand background.
+// Shared "Matrix code rain" engine for the Nexcode brand background.
 // One <canvas>, requestAnimationFrame, no external library. Used by:
 // - <HackerBackground /> (full-viewport ambient layer, mounted in root layout)
 //

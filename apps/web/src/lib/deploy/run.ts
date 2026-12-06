@@ -74,7 +74,7 @@ export async function startDeploy({
     githubToken,
     project.github_repo,
     withDeployWatermark(files ?? [], project),
-    "Deploy from Buildflow"
+    "Deploy from Nexcode"
   );
 
   const { data: deploy, error } = await supabase

@@ -1,8 +1,8 @@
 {
-  "name": "@buildflow/api-client",
+  "name": "@nexcode/api-client",
   "version": "0.0.0",
   "private": true,
-  "description": "Typed client for the Buildflow web API — shared by the web app and CLI.",
+  "description": "Typed client for the Nexcode web API — shared by the web app and CLI.",
   "license": "MIT",
   "type": "module",
   "main": "./src/index.ts",

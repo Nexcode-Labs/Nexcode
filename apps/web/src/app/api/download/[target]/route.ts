@@ -1,12 +1,12 @@
 import { NextResponse } from "next/server";
 
-const RELEASE_BASE = "https://github.com/Nexus-Office-room/Buildflow-Downloads/releases/latest/download";
+const RELEASE_BASE = "https://github.com/Nexcode-Labs/Nexcode-Downloads/releases/latest/download";
 
 const archives: Record<string, string> = {
-  linux: "Buildflow-Linux.zip",
-  "macos-arm64": "Buildflow-macOS-Apple-Silicon.zip",
-  "macos-x64": "Buildflow-macOS-Intel.zip",
-  windows: "Buildflow-Windows.zip",
+  linux: "Nexcode-Linux.zip",
+  "macos-arm64": "Nexcode-macOS-Apple-Silicon.zip",
+  "macos-x64": "Nexcode-macOS-Intel.zip",
+  windows: "Nexcode-Windows.zip",
 };
 
 export async function GET(_request: Request, context: { params: Promise<{ target: string }> }) {
@@ -16,7 +16,7 @@ export async function GET(_request: Request, context: { params: Promise<{ target
     return NextResponse.json({ error: "Unknown download." }, { status: 404 });
   }
 
-  // Proxy the public installer asset so download clicks remain on the Buildflow domain.
+  // Proxy the public installer asset so download clicks remain on the Nexcode domain.
   const upstream = await fetch(`${RELEASE_BASE}/${encodeURIComponent(archive)}`, {
     cache: "no-store",
     redirect: "follow",

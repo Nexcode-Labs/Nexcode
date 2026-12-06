@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { createClient } from "@/lib/supabase/client";
 import { sanitizeDisplayName } from "@/lib/profile";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 
 type MeInfo = {
   displayName: string;
@@ -185,7 +185,7 @@ export default function ProfilePage() {
     <div className="min-h-screen px-6 py-10 text-neutral-100">
       <div className="mx-auto max-w-2xl">
         <div className="mb-8 flex items-center gap-3">
-          <BuildflowLogo surface="nav" />
+          <NexcodeLogo surface="nav" />
           <h1 className="text-2xl font-semibold">Account</h1>
           <Link href="/projects" className="ml-auto text-sm text-neutral-400 hover:text-neutral-200">
             ← Back to workspace
@@ -196,7 +196,7 @@ export default function ProfilePage() {
           <div>
             <h2 className="text-sm font-semibold text-neutral-300">Display name</h2>
             <p className="mb-2 text-xs text-neutral-500">
-              How Buildflow addresses you — in the nav, Memory Board, Audit Log,
+              How Nexcode addresses you — in the nav, Memory Board, Audit Log,
               and as the author on your GitHub commits.
             </p>
             {loading ? (

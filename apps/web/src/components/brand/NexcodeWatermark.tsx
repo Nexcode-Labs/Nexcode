@@ -1,9 +1,9 @@
 "use client";
 
 import { useCallback, useSyncExternalStore } from "react";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import {
-  BUILDFLOW_LANDING_URL,
+  NEXCODE_LANDING_URL,
   WATERMARK_DISMISS_KEY,
   WATERMARK_GRADIENT,
 } from "@/lib/brand";
@@ -38,7 +38,7 @@ function getServerSnapshot(): boolean {
 // React twin of the vanilla watermark snippet in lib/brand.ts. Same geometry,
 // same gradient, same session-dismiss behavior — so preview, deployed sites,
 // and any in-app surface (e.g. a future docs export) stay visually identical.
-export default function BuildflowWatermark() {
+export default function NexcodeWatermark() {
   const visible = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
   const dismiss = useCallback(() => {
@@ -59,7 +59,7 @@ export default function BuildflowWatermark() {
       style={{ fontFamily: 'ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif' }}
     >
       <a
-        href={BUILDFLOW_LANDING_URL}
+        href={NEXCODE_LANDING_URL}
         target="_blank"
         rel="noopener noreferrer"
         className="flex h-[30px] items-center gap-[7px] rounded-full border-0 py-0 pl-[5px] pr-[9px] no-underline shadow-[0_4px_16px_rgba(0,0,0,0.35)]"
@@ -76,16 +76,16 @@ export default function BuildflowWatermark() {
         >
           {/* Inline SVG mark as fallback (deployed-site snippet has no React); the
               logo image is the primary render for the React component. */}
-          <BuildflowLogo surface="watermark" className="h-full w-full" />
+          <NexcodeLogo surface="watermark" className="h-full w-full" />
         </span>
         <span className="whitespace-nowrap text-[11.5px] font-semibold tracking-[0.01em] text-neutral-100">
-          Built with Buildflow
+          Built with Nexcode
         </span>
       </a>
       <button
         type="button"
         onClick={dismiss}
-        aria-label="Dismiss Buildflow watermark"
+        aria-label="Dismiss Nexcode watermark"
         className="cursor-pointer border-0 bg-transparent px-[3px] py-1 text-sm leading-none text-white/50 hover:text-white"
       >
         &times;

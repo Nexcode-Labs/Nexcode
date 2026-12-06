@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Buildflow Companion",
+  title: "Nexcode Companion",
 };
 
 export default function PetWindowPage() {
-  return <main className="pet-window-shell" aria-label="Buildflow companion window" />;
+  return <main className="pet-window-shell" aria-label="Nexcode companion window" />;
 }

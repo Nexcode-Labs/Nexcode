@@ -2,7 +2,7 @@ import Link from "next/link";
 import { ROLE_LABELS, ROLE_COLORS } from "@/lib/pipeline/roles";
 import { ROLE_ICONS } from "@/lib/pipeline/roleIcons";
 import { ROLES, type Role } from "@/types/db";
-import BuildflowLogo from "@/components/brand/BuildflowLogo";
+import NexcodeLogo from "@/components/brand/NexcodeLogo";
 import MaskRevealHero from "./MaskRevealHero";
 
 const ROLE_TAGLINES: Record<Role, string> = {
@@ -15,11 +15,11 @@ const ROLE_TAGLINES: Record<Role, string> = {
 
 export default function LandingPage() {
   return (
-    <div className="buildflow-landing min-h-screen text-neutral-100">
+    <div className="nexcode-landing min-h-screen text-neutral-100">
       <header className="landing-header mx-auto flex max-w-6xl items-center justify-between px-6 py-5">
-        <Link href="/" aria-label="Buildflow home" className="flex items-center gap-2.5">
-          <BuildflowLogo surface="nav" />
-          <span className="text-sm font-semibold tracking-wide">Buildflow</span>
+        <Link href="/" aria-label="Nexcode home" className="flex items-center gap-2.5">
+          <NexcodeLogo surface="nav" />
+          <span className="text-sm font-semibold tracking-wide">Nexcode</span>
         </Link>
         <nav aria-label="Main navigation" className="flex items-center gap-5">
           <a href="#how-it-works" className="hidden text-sm text-neutral-400 transition hover:text-white sm:inline">
@@ -108,7 +108,7 @@ export default function LandingPage() {
         <div className="grid gap-6 sm:grid-cols-2">
           <div className="glass-panel rounded-xl p-6">
             <h3 className="mb-3 text-sm font-semibold text-neutral-400">
-              Without Buildflow
+              Without Nexcode
             </h3>
             <ul className="space-y-2 text-sm text-neutral-500">
               <li>— A chat tab that forgets everything tomorrow</li>
@@ -120,7 +120,7 @@ export default function LandingPage() {
           </div>
           <div className="glass-panel rounded-xl p-6" style={{ borderColor: "var(--role-analyst)" }}>
             <h3 className="mb-3 text-sm font-semibold" style={{ color: "var(--role-analyst)" }}>
-              With Buildflow
+              With Nexcode
             </h3>
             <ul className="space-y-2 text-sm text-neutral-300">
               <li>— One workspace per project, memory included</li>
@@ -134,7 +134,7 @@ export default function LandingPage() {
       </section>
 
       <footer className="mx-auto max-w-6xl px-6 pb-12 text-center text-xs text-neutral-600">
-        Buildflow
+        Nexcode
       </footer>
     </div>
   );

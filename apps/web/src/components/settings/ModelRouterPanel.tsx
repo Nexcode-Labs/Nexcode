@@ -6,7 +6,7 @@ import { ROLE_LABELS, ROLE_COLORS } from "@/lib/pipeline/roles";
 import { MODEL_CATALOG, PROVIDER_LABELS } from "@/lib/providers/catalog";
 import { DEFAULT_PROVIDER_CONFIG, type ProviderName } from "@/lib/providers";
 import { AI_PROVIDER_CHOICES, DIRECT_AI_PROVIDER_VALUES } from "@/lib/providers/connections";
-import { createNexusClient } from "@buildflow/api-client";
+import { createNexusClient } from "@nexcode/api-client";
 import { useApprovalFlow } from "@/components/common/ApprovalDialog";
 import type { Integration } from "@/types/db";
 
@@ -228,9 +228,9 @@ export default function ModelRouterPanel({
           <h2 className="text-lg font-semibold">Model Router</h2>
           <span
             className="rounded-full bg-neutral-800 px-2 py-0.5 text-[10px] font-medium text-neutral-400"
-            title="Roles without an explicit assignment run on Buildflow's shared AI key, capped at the Free-tier monthly allowance. Add your own key to remove the cap."
+            title="Roles without an explicit assignment run on Nexcode's shared AI key, capped at the Free-tier monthly allowance. Add your own key to remove the cap."
           >
-            Using Buildflow&apos;s shared AI (Free tier)
+            Using Nexcode&apos;s shared AI (Free tier)
           </span>
         </div>
         <p className="mb-4 text-sm text-neutral-500">
