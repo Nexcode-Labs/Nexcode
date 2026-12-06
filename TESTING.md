@@ -221,10 +221,10 @@ To activate tier 2 in CI, add `VERCEL_TOKEN` (read-scope token, short
 expiry) and `VERCEL_PROJECT_ID` (`prj_Otwd27uVSYGB2vukQD9zJzOQYAEt`) as
 GitHub Actions secrets. Never paste tokens into chat or commit them.
 
-### Production domain: use `nexus-office-pi.vercel.app`
+### Production domain: use `nexcode-labs.vercel.app`
 
-The canonical production URL is **https://nexus-office-pi.vercel.app**
-(project `nexcode`, `prj_Otwd27uVSYGB2vukQD9zJzOQYAEt`). The bare
+The canonical production URL is **https://nexcode-labs.vercel.app**
+(project `nexcode-labs`, `prj_Otwd27uVSYGB2vukQD9zJzOQYAEt`). The bare
 `nexcode.vercel.app` subdomain is **not ours**: it is held by an
 unrelated static-editor project on a different Vercel account, which is
 also why this project got the `-pi` suffix at creation time. Adding the
@@ -248,7 +248,7 @@ the linked account (name `lekanay2005-coder`, email
 - [ ] One authenticated flow works end-to-end (e.g. send a chat message)
 
 Last pass: 2026-10-02, deploy `dpl_GLjuGWW2hxRsJtmRfibxmBbmCRU4`
-(commit `3ce9703`) — Ready; `nexus-office-pi.vercel.app` returns 200 on
+(commit `3ce9703`) — Ready; `nexcode-labs.vercel.app` returns 200 on
 `/` and `/login`; `/api/config` returns the Supabase URL + anon key;
 unauthenticated `/api/projects` and `/api/me/display-name` return 401.
 The authenticated-flow checkbox still needs a human pass with a test

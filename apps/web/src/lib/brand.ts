@@ -10,7 +10,7 @@
 export const NEXCODE_LANDING_URL =
   process.env.NEXT_PUBLIC_NEXCODE_URL ||
   process.env.NEXT_PUBLIC_NEXUS_URL ||
-  "https://nexus-office-pi.vercel.app";
+  "https://nexcode-labs.vercel.app";
 
 // sessionStorage key: dismissing the badge hides it for that browser session
 // only and never changes the project-level settings toggles.

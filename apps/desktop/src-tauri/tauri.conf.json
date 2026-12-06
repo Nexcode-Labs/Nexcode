@@ -4,7 +4,7 @@
   "version": "0.1.2",
   "identifier": "com.nexcode.desktop",
   "build": {
-    "frontendDist": "https://nexus-office-pi.vercel.app/"
+    "frontendDist": "https://nexcode-labs.vercel.app/"
   },
   "app": {
     "windows": [
